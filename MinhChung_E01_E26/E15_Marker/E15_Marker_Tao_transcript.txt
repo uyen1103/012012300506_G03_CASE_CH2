@@ -1,0 +1,81 @@
+===== C:\Case\Transcript\E15_Marker_Tao.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261220190909
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC01 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2124
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E15_Marker_Tao.txt
+
+Sunday, December 20, 2026 7:09:09 PM
+
+Name       : Marker-G03
+ObjectGUID : c24c14f9-c909-4a34-9d0d-8250295f9b0f
+
+Syncing all NC's held on G03-DC01.
+Syncing partition: DC=ForestDnsZones,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: DC=DomainDnsZones,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: CN=Schema,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261220190910
+**********************
+

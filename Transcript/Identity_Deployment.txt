@@ -1,0 +1,81 @@
+# LƯU Ý: đây là transcript KIỂM TRA LẠI ngày 21/12/2026, KHÔNG phải bản ghi gốc lúc thực hiện.
+# Nội dung chỉ đối chiếu trạng thái hiện tại. Bằng chứng gốc nằm ở ảnh E01–E26, Baseline và Transcript/Replication_FSMO.txt.
+
+Transcript started, output file is C:\Case\Transcript\Identity_kiemtra_21122026.txt
+
+Monday, December 21, 2026 8:42:38 PM
+
+Name              : Case-G03
+DistinguishedName : OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name              : Users
+DistinguishedName : OU=Users,OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name              : Computers
+DistinguishedName : OU=Computers,OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name              : Service Accounts
+DistinguishedName : OU=Service Accounts,OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name              : Privileged
+DistinguishedName : OU=Privileged,OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name              : Operations
+DistinguishedName : OU=Operations,OU=Users,OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name              : Sales
+DistinguishedName : OU=Sales,OU=Users,OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name              : Finance
+DistinguishedName : OU=Finance,OU=Users,OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name              : IT
+DistinguishedName : OU=IT,OU=Users,OU=Case-G03,DC=corp,DC=example,DC=test
+
+Name       : GG_G03_Finance_Users
+GroupScope : Global
+
+Name       : GG_G03_Helpdesk_L1
+GroupScope : Global
+
+Name       : GG_G03_IT_Users
+GroupScope : Global
+
+Name       : GG_G03_Operations_Users
+GroupScope : Global
+
+Name       : GG_G03_Sales_Users
+GroupScope : Global
+
+Name           : hd.g03
+SamAccountName : hd.g03
+Enabled        : True
+
+Name           : svc_app_g03
+SamAccountName : svc_app_g03
+Enabled        : True
+
+Name           : case.user.g03
+SamAccountName : case.user.g03
+Enabled        : True
+
+Line 101: Allow EXAMPLE\GG_G03_Helpdesk_L1      Reset Password
+Line 102: Allow EXAMPLE\GG_G03_Helpdesk_L1      SPECIAL ACCESS for pwdLastSet
+Line 104: Allow EXAMPLE\GG_G03_Helpdesk_L1      SPECIAL ACCESS for lockoutTime
+
+Transcript stopped, output file is C:\Case\Transcript\Identity_kiemtra_21122026.txt
+
+===== E10_Import_G03_Log.csv (nhật ký nhập 12 người dùng, 18/12/2026) =====
+"Time","SamAccountName","Department","Status","Message"
+"2026-12-18 20:15:42","an.nguyen","Operations","OK","Thêm vào nhóm GG_G03_Operations_Users"
+"2026-12-18 20:15:42","binh.tran","Operations","OK","Thêm vào nhóm GG_G03_Operations_Users"
+"2026-12-18 20:15:42","chi.le","Operations","OK","Thêm vào nhóm GG_G03_Operations_Users"
+"2026-12-18 20:15:42","dung.pham","Sales","OK","Thêm vào nhóm GG_G03_Sales_Users"
+"2026-12-18 20:15:42","giang.vo","Sales","OK","Thêm vào nhóm GG_G03_Sales_Users"
+"2026-12-18 20:15:42","hoa.do","Sales","OK","Thêm vào nhóm GG_G03_Sales_Users"
+"2026-12-18 20:15:43","khanh.bui","Finance","OK","Thêm vào nhóm GG_G03_Finance_Users"
+"2026-12-18 20:15:43","lan.hoang","Finance","OK","Thêm vào nhóm GG_G03_Finance_Users"
+"2026-12-18 20:15:43","minh.ngo","Finance","OK","Thêm vào nhóm GG_G03_Finance_Users"
+"2026-12-18 20:15:43","nam.dang","IT","OK","Thêm vào nhóm GG_G03_IT_Users"
+"2026-12-18 20:15:43","oanh.ly","IT","OK","Thêm vào nhóm GG_G03_IT_Users"
+"2026-12-18 20:15:43","quang.ta","IT","OK","Thêm vào nhóm GG_G03_IT_Users"

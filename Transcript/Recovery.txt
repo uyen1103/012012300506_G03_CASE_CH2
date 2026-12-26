@@ -1,0 +1,15 @@
+# LƯU Ý: đây là transcript KIỂM TRA LẠI ngày 21/12/2026, KHÔNG phải bản ghi gốc lúc thực hiện.
+# Nội dung chỉ đối chiếu trạng thái hiện tại. Bằng chứng gốc nằm ở ảnh E01–E26, Baseline và Transcript/Replication_FSMO.txt.
+
+Transcript started, output file is C:\Case\Transcript\Recovery_kiemtra_21122026.txt
+
+Monday, December 21, 2026 8:42:28 PM
+
+DistinguishedName : CN=case.user.g03,OU=IT,OU=Users,OU=Case-G03,DC=corp,DC=example,DC=test
+Enabled           : True
+UserPrincipalName : case.user.g03@corp.example.test
+pwdLastSet        : 134422419110284599
+
+Name : Domain Users
+
+Transcript stopped, output file is C:\Case\Transcript\Recovery_kiemtra_21122026.txt

@@ -1,0 +1,639 @@
+Thoi gian: 12/19/2026 23:46:50
+May: G03-DC01
+
+
+Name          : Recycle Bin Feature
+EnabledScopes : {CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test, 
+                CN=Partitions,CN=Configuration,DC=corp,DC=example,DC=test, CN=NTDS 
+                Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test}
+
+
+
+Replication Summary Start Time: 2026-12-19 23:46:50
+
+
+
+Beginning data collection for replication summary, this may take awhile:
+
+  .....
+
+
+
+
+
+Source DSA          largest delta    fails/total %%   error
+
+ G03-DC01                  01m:25s    0 /   5    0  
+
+ G03-DC02                  01m:25s    0 /   5    0  
+
+
+
+
+
+Destination DSA     largest delta    fails/total %%   error
+
+ G03-DC01                  01m:25s    0 /   5    0  
+
+ G03-DC02                  01m:25s    0 /   5    0  
+
+
+
+
+
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC01.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+
+
+Directory Server Diagnosis
+
+
+Performing initial setup:
+
+   Trying to find home server...
+
+   Home Server = G03-DC01
+
+   * Identified AD Forest. 
+   Done gathering initial info.
+
+
+Doing initial required tests
+
+   
+   Testing server: HCM-Site\G03-DC01
+
+      Starting test: Connectivity
+
+         ......................... G03-DC01 passed test Connectivity
+
+   
+   Testing server: HCM-Site\G03-DC02
+
+      Starting test: Connectivity
+
+         ......................... G03-DC02 passed test Connectivity
+
+
+
+Doing primary tests
+
+   
+   Testing server: HCM-Site\G03-DC01
+
+   
+   Testing server: HCM-Site\G03-DC02
+
+   
+      
+         Starting test: DNS
+
+            
+
+            DNS Tests are running and not hung. Please wait a few minutes...
+
+               Starting test: DNS
+
+                  ......................... G03-DC02 passed test DNS
+
+         ......................... G03-DC01 passed test DNS
+
+   
+   Running partition tests on : ForestDnsZones
+
+   
+   Running partition tests on : DomainDnsZones
+
+   
+   Running partition tests on : Schema
+
+   
+   Running partition tests on : Configuration
+
+   
+   Running partition tests on : corp
+
+   
+   Running enterprise tests on : corp.example.test
+
+      Starting test: DNS
+
+         ......................... corp.example.test passed test DNS
+
+
+Directory Server Diagnosis
+
+
+Performing initial setup:
+
+   Trying to find home server...
+
+   Home Server = G03-DC01
+
+   * Identified AD Forest. 
+   Done gathering initial info.
+
+
+Doing initial required tests
+
+   
+   Testing server: HCM-Site\G03-DC01
+
+      Starting test: Connectivity
+
+         ......................... G03-DC01 passed test Connectivity
+
+   
+   Testing server: HCM-Site\G03-DC02
+
+      Starting test: Connectivity
+
+         ......................... G03-DC02 passed test Connectivity
+
+
+
+Doing primary tests
+
+   
+   Testing server: HCM-Site\G03-DC01
+
+      Starting test: Advertising
+
+         ......................... G03-DC01 passed test Advertising
+
+      Starting test: CheckSecurityError
+
+         [G03-DC01] No security related replication errors were found on this
+
+         DC!  To target the connection to a specific source DC use
+
+         /ReplSource:<DC>.
+
+         ......................... G03-DC01 passed test CheckSecurityError
+
+      Starting test: CutoffServers
+
+         ......................... G03-DC01 passed test CutoffServers
+
+      Starting test: FrsEvent
+
+         ......................... G03-DC01 passed test FrsEvent
+
+      Starting test: DFSREvent
+
+         There are warning or error events within the last 24 hours after the
+
+         SYSVOL has been shared.  Failing SYSVOL replication problems may cause
+
+         Group Policy problems. 
+         ......................... G03-DC01 failed test DFSREvent
+
+      Starting test: SysVolCheck
+
+         ......................... G03-DC01 passed test SysVolCheck
+
+      Starting test: FrsSysVol
+
+         ......................... G03-DC01 passed test FrsSysVol
+
+      Starting test: KccEvent
+
+         ......................... G03-DC01 passed test KccEvent
+
+      Starting test: KnowsOfRoleHolders
+
+         ......................... G03-DC01 passed test KnowsOfRoleHolders
+
+      Starting test: MachineAccount
+
+         ......................... G03-DC01 passed test MachineAccount
+
+      Starting test: NCSecDesc
+
+         ......................... G03-DC01 passed test NCSecDesc
+
+      Starting test: NetLogons
+
+         ......................... G03-DC01 passed test NetLogons
+
+      Starting test: ObjectsReplicated
+
+         ......................... G03-DC01 passed test ObjectsReplicated
+
+      Starting test: OutboundSecureChannels
+
+         ** Did not run Outbound Secure Channels test because /testdomain: was
+
+         not entered
+
+         ......................... G03-DC01 passed test OutboundSecureChannels
+
+      Starting test: Replications
+
+         ......................... G03-DC01 passed test Replications
+
+      Starting test: RidManager
+
+         ......................... G03-DC01 passed test RidManager
+
+      Starting test: Services
+
+         ......................... G03-DC01 passed test Services
+
+      Starting test: SystemLog
+
+         An error event occurred.  EventID: 0x80001778
+
+            Time Generated: 12/19/2026   22:59:59
+
+            Event String:
+
+            The previous system shutdown at 8:47:51 PM on 12/19/2026 was unexpected.
+
+         An error event occurred.  EventID: 0x00000029
+
+            Time Generated: 12/19/2026   22:59:50
+
+            Event String:
+
+            The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly.
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/19/2026   23:00:10
+
+            Event String:
+
+            Name resolution for the name _ldap._tcp.dc._msdcs.corp.example.test. timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x000727AA
+
+            Time Generated: 12/19/2026   23:00:22
+
+            Event String:
+
+            The WinRM service failed to create the following SPNs: WSMAN/G03-DC01.corp.example.test; WSMAN/G03-DC01. 
+
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/19/2026   23:00:29
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: No such host is known. (0x80072AF9)
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/19/2026   23:00:43
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: No such host is known. (0x80072AF9)
+
+         An error event occurred.  EventID: 0x00000422
+
+            Time Generated: 12/19/2026   23:03:40
+
+            Event String:
+
+            The processing of Group Policy failed. Windows attempted to read the file \\corp.example.test\sysvol\corp.example.test\Policies\{31B2F340-016D-11D2-945F-00C04FB984F9}\gpt.ini from a domain controller and was not successful. Group Policy settings may not be applied until this event is resolved. This issue may be transient and could be caused by one or more of the following: 
+
+
+         A warning event occurred.  EventID: 0x00002720
+
+            Time Generated: 12/19/2026   23:03:50
+
+            Event String:
+
+            The application-specific permission settings do not grant Local Launch permission for the COM Server application with CLSID 
+
+
+         A warning event occurred.  EventID: 0x80000434
+
+            Time Generated: 12/19/2026   23:04:00
+
+            Event String:
+
+            The reason supplied by user EXAMPLE\Administrator for the last unexpected shutdown of this computer is: Other (Unplanned)
+
+
+         A warning event occurred.  EventID: 0x00001796
+
+            Time Generated: 12/19/2026   23:06:56
+
+            Event String:
+
+            Microsoft Windows Server has detected that NTLM authentication is presently being used between clients and this server. This event occurs once per boot of the server on the first time a client uses NTLM with this server.
+
+
+         ......................... G03-DC01 failed test SystemLog
+
+      Starting test: Topology
+
+         ......................... G03-DC01 passed test Topology
+
+      Starting test: VerifyEnterpriseReferences
+
+         ......................... G03-DC01 passed test
+
+         VerifyEnterpriseReferences
+
+      Starting test: VerifyReferences
+
+         ......................... G03-DC01 passed test VerifyReferences
+
+      Starting test: VerifyReplicas
+
+         ......................... G03-DC01 passed test VerifyReplicas
+
+   
+   Testing server: HCM-Site\G03-DC02
+
+      Starting test: Advertising
+
+         ......................... G03-DC02 passed test Advertising
+
+      Starting test: CheckSecurityError
+
+         [G03-DC02] No security related replication errors were found on this
+
+         DC!  To target the connection to a specific source DC use
+
+         /ReplSource:<DC>.
+
+         ......................... G03-DC02 passed test CheckSecurityError
+
+      Starting test: CutoffServers
+
+         ......................... G03-DC02 passed test CutoffServers
+
+      Starting test: FrsEvent
+
+         ......................... G03-DC02 passed test FrsEvent
+
+      Starting test: DFSREvent
+
+         The event log DFS Replication on server G03-DC02.corp.example.test
+
+         could not be queried, error 0x6ba "The RPC server is unavailable."
+
+         ......................... G03-DC02 failed test DFSREvent
+
+      Starting test: SysVolCheck
+
+         ......................... G03-DC02 passed test SysVolCheck
+
+      Starting test: FrsSysVol
+
+         ......................... G03-DC02 passed test FrsSysVol
+
+      Starting test: KccEvent
+
+         The event log Directory Service on server G03-DC02.corp.example.test
+
+         could not be queried, error 0x6ba "The RPC server is unavailable."
+
+         ......................... G03-DC02 failed test KccEvent
+
+      Starting test: KnowsOfRoleHolders
+
+         ......................... G03-DC02 passed test KnowsOfRoleHolders
+
+      Starting test: MachineAccount
+
+         ......................... G03-DC02 passed test MachineAccount
+
+      Starting test: NCSecDesc
+
+         ......................... G03-DC02 passed test NCSecDesc
+
+      Starting test: NetLogons
+
+         ......................... G03-DC02 passed test NetLogons
+
+      Starting test: ObjectsReplicated
+
+         ......................... G03-DC02 passed test ObjectsReplicated
+
+      Starting test: OutboundSecureChannels
+
+         ** Did not run Outbound Secure Channels test because /testdomain: was
+
+         not entered
+
+         ......................... G03-DC02 passed test OutboundSecureChannels
+
+      Starting test: Replications
+
+         ......................... G03-DC02 passed test Replications
+
+      Starting test: RidManager
+
+         ......................... G03-DC02 passed test RidManager
+
+      Starting test: Services
+
+         ......................... G03-DC02 passed test Services
+
+      Starting test: SystemLog
+
+         The event log System on server G03-DC02.corp.example.test could not be
+
+         queried, error 0x6ba "The RPC server is unavailable."
+
+         ......................... G03-DC02 failed test SystemLog
+
+      Starting test: Topology
+
+         ......................... G03-DC02 passed test Topology
+
+      Starting test: VerifyEnterpriseReferences
+
+         ......................... G03-DC02 passed test
+
+         VerifyEnterpriseReferences
+
+      Starting test: VerifyReferences
+
+         ......................... G03-DC02 passed test VerifyReferences
+
+      Starting test: VerifyReplicas
+
+         ......................... G03-DC02 passed test VerifyReplicas
+
+   
+      
+         Starting test: DNS
+
+               Starting test: DNS
+
+                  
+
+                  DNS Tests are running and not hung. Please wait a few
+
+                  minutes...
+
+                  ......................... G03-DC02 passed test DNS
+
+         ......................... G03-DC01 passed test DNS
+
+   
+   Running partition tests on : ForestDnsZones
+
+      Starting test: CheckSDRefDom
+
+         ......................... ForestDnsZones passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... ForestDnsZones passed test
+
+         CrossRefValidation
+
+   
+   Running partition tests on : DomainDnsZones
+
+      Starting test: CheckSDRefDom
+
+         ......................... DomainDnsZones passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... DomainDnsZones passed test
+
+         CrossRefValidation
+
+   
+   Running partition tests on : Schema
+
+      Starting test: CheckSDRefDom
+
+         ......................... Schema passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... Schema passed test CrossRefValidation
+
+   
+   Running partition tests on : Configuration
+
+      Starting test: CheckSDRefDom
+
+         ......................... Configuration passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... Configuration passed test CrossRefValidation
+
+   
+   Running partition tests on : corp
+
+      Starting test: CheckSDRefDom
+
+         ......................... corp passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... corp passed test CrossRefValidation
+
+   
+   Running enterprise tests on : corp.example.test
+
+      Starting test: DNS
+
+         ......................... corp.example.test passed test DNS
+
+      Starting test: LocatorCheck
+
+         ......................... corp.example.test passed test LocatorCheck
+
+      Starting test: FsmoCheck
+
+         ......................... corp.example.test passed test FsmoCheck
+
+      Starting test: Intersite
+
+         Doing intersite inbound replication test on site HCM-Site: 
+         ......................... corp.example.test passed test Intersite
+
+
+==== KIEM KE BO SUNG 12/19/2026 23:57:48 (may G03-DC01) ====
+
+
+Name               : corp.example.test
+ForestMode         : Windows2016Forest
+Sites              : {Default-First-Site-Name, HCM-Site, Branch-Site}
+GlobalCatalogs     : {G03-DC01.corp.example.test, G03-DC02.corp.example.test}
+SchemaMaster       : G03-DC01.corp.example.test
+DomainNamingMaster : G03-DC01.corp.example.test
+
+
+
+
+
+
+DNSRoot              : corp.example.test
+NetBIOSName          : EXAMPLE
+DomainMode           : Windows2016Domain
+PDCEmulator          : G03-DC01.corp.example.test
+RIDMaster            : G03-DC01.corp.example.test
+InfrastructureMaster : G03-DC01.corp.example.test
+
+
+
+
+
+HostName                   Site     IPv4Address   IsGlobalCatalog OperatingSystem                        
+--------                   ----     -----------   --------------- ---------------                        
+G03-DC01.corp.example.test HCM-Site 192.168.10.10            True Windows Server 2022 Standard Evaluation
+G03-DC02.corp.example.test HCM-Site 192.168.10.11            True Windows Server 2022 Standard Evaluation
+
+
+
+
+Name    
+----    
+HCM-Site
+
+
+
+
+
+InterfaceAlias : Ethernet0
+IPv4Address    : {192.168.10.10}
+
+
+
+
+
+InterfaceAlias              ServerAddresses               
+--------------              ---------------               
+Ethernet0                   {192.168.10.10, 192.168.10.11}
+Loopback Pseudo-Interface 1 {}                            
+
+
+
+Leap Indicator: 0(no warning)
+Stratum: 1 (primary reference - syncd by radio clock)
+Precision: -23 (119.209ns per tick)
+Root Delay: 0.0000000s
+Root Dispersion: 10.0000000s
+ReferenceId: 0x4C4F434C (source name:  "LOCL")
+Last Successful Sync Time: 12/19/2026 11:00:29 PM
+Source: Local CMOS Clock
+Poll Interval: 6 (64s)
+
+
+
+Name            Site                                                               
+----            ----                                                               
+192.168.10.0/24 CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test   
+192.168.20.0/24 CN=Branch-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+
+
+

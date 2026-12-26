@@ -1,0 +1,52 @@
+===== C:\Case\Transcript\E16_dcdiag_DC02.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261219195837
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC02 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noExit -Command Invoke-SConfigLogon
+Process ID: 3404
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E16_dcdiag_DC02.txt
+         [G03-DC01] No security related replication errors were found on this DC!  To target the connection to a specific source DC use /ReplSource:<DC>.
+         The event log DFS Replication on server G03-DC01.corp.example.test could not be queried, error 0x6ba "The RPC server is unavailable."
+         ......................... G03-DC01 failed test DFSREvent
+         The event log Directory Service on server G03-DC01.corp.example.test could not be queried, error 0x6ba "The RPC server is unavailable."
+         ......................... G03-DC01 failed test KccEvent
+         ** Did not run Outbound Secure Channels test because /testdomain: was not entered
+         The event log System on server G03-DC01.corp.example.test could not be queried, error 0x6ba "The RPC server is unavailable."
+         ......................... G03-DC01 failed test SystemLog
+         [G03-DC02] No security related replication errors were found on this DC!  To target the connection to a specific source DC use /ReplSource:<DC>.
+         There are warning or error events within the last 24 hours after the SYSVOL has been shared.  Failing SYSVOL replication problems may cause Group Policy problems.
+         ......................... G03-DC02 failed test DFSREvent
+         ** Did not run Outbound Secure Channels test because /testdomain: was not entered
+         ......................... corp.example.test failed test Intersite
+Replication Summary Start Time: 2026-12-19 20:02:02
+
+Beginning data collection for replication summary, this may take awhile:
+  .....
+
+
+Source DSA          largest delta    fails/total %%   error
+ G03-DC01                     :33s    0 /   5    0
+ G03-DC02                     :33s    0 /   5    0
+
+
+Destination DSA     largest delta    fails/total %%   error
+ G03-DC01                     :34s    0 /   5    0
+ G03-DC02                     :34s    0 /   5    0
+
+**********************
+Windows PowerShell transcript end
+End time: 20261219200203
+**********************

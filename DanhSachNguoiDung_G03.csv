@@ -1,0 +1,13 @@
+SamAccountName,GivenName,Surname,DisplayName,UPN,Department,Title,Group,Enabled
+an.nguyen,An,Nguyen,Nguyen Van An,an.nguyen@corp.example.test,Operations,Nhan vien van hanh,GG_G03_Operations_Users,TRUE
+binh.tran,Binh,Tran,Tran Thanh Binh,binh.tran@corp.example.test,Operations,Nhan vien van hanh,GG_G03_Operations_Users,TRUE
+chi.le,Chi,Le,Le Minh Chi,chi.le@corp.example.test,Operations,Truong nhom van hanh,GG_G03_Operations_Users,TRUE
+dung.pham,Dung,Pham,Pham Thi Dung,dung.pham@corp.example.test,Sales,Nhan vien kinh doanh,GG_G03_Sales_Users,TRUE
+giang.vo,Giang,Vo,Vo Huong Giang,giang.vo@corp.example.test,Sales,Nhan vien kinh doanh,GG_G03_Sales_Users,TRUE
+hoa.do,Hoa,Do,Do Thu Hoa,hoa.do@corp.example.test,Sales,Truong phong kinh doanh,GG_G03_Sales_Users,TRUE
+khanh.bui,Khanh,Bui,Bui Quoc Khanh,khanh.bui@corp.example.test,Finance,Ke toan vien,GG_G03_Finance_Users,TRUE
+lan.hoang,Lan,Hoang,Hoang Ngoc Lan,lan.hoang@corp.example.test,Finance,Ke toan vien,GG_G03_Finance_Users,TRUE
+minh.ngo,Minh,Ngo,Ngo Duc Minh,minh.ngo@corp.example.test,Finance,Truong nhom tai chinh,GG_G03_Finance_Users,TRUE
+nam.dang,Nam,Dang,Dang Hai Nam,nam.dang@corp.example.test,IT,Ky su he thong,GG_G03_IT_Users,TRUE
+oanh.ly,Oanh,Ly,Ly Kim Oanh,oanh.ly@corp.example.test,IT,Quan tri vien mang,GG_G03_IT_Users,TRUE
+quang.ta,Quang,Ta,Ta Minh Quang,quang.ta@corp.example.test,IT,Ho tro ky thuat,GG_G03_IT_Users,TRUE

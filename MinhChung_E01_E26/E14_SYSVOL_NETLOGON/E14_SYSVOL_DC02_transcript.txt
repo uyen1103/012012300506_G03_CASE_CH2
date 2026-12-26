@@ -1,0 +1,92 @@
+===== C:\Case\Transcript\E14_SYSVOL_DC02.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261219201542
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC02 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noExit -Command Invoke-SConfigLogon
+Process ID: 3404
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E14_SYSVOL_DC02.txt
+
+Saturday, December 19, 2026 8:15:42 PM
+G03-DC02
+
+AvailabilityType      : NonClustered
+CachingMode           : Manual
+CATimeout             : 0
+CompressData          : False
+ConcurrentUserLimit   : 0
+ContinuouslyAvailable : False
+CurrentUsers          : 0
+Description           : Logon server share
+EncryptData           : False
+FolderEnumerationMode : Unrestricted
+IdentityRemoting      : False
+Infrastructure        : False
+LeasingMode           : Shared
+Name                  : NETLOGON
+Path                  : C:\Windows\SYSVOL\sysvol\corp.example.test\SCRIPTS
+Scoped                : False
+ScopeName             : *
+SecurityDescriptor    : O:BAG:SYD:(A;;0x1200a9;;;WD)(A;;FA;;;BA)
+ShadowCopy            : False
+ShareState            : Online
+ShareType             : FileSystemDirectory
+SmbInstance           : Default
+Special               : False
+Temporary             : False
+Volume                : \\?\Volume{11a24afc-f59d-40dc-88dc-b45b36849294}\
+PSComputerName        :
+PresetPathAcl         : System.Security.AccessControl.DirectorySecurity
+
+
+AvailabilityType      : NonClustered
+CachingMode           : Manual
+CATimeout             : 0
+CompressData          : False
+ConcurrentUserLimit   : 0
+ContinuouslyAvailable : False
+CurrentUsers          : 0
+Description           : Logon server share
+EncryptData           : False
+FolderEnumerationMode : Unrestricted
+IdentityRemoting      : False
+Infrastructure        : False
+LeasingMode           : Shared
+Name                  : SYSVOL
+Path                  : C:\Windows\SYSVOL\sysvol
+Scoped                : False
+ScopeName             : *
+SecurityDescriptor    : O:BAG:SYD:(A;;0x1200a9;;;WD)(A;;FA;;;BA)(A;;FA;;;AU)
+ShadowCopy            : False
+ShareState            : Online
+ShareType             : FileSystemDirectory
+SmbInstance           : Default
+Special               : False
+Temporary             : False
+Volume                : \\?\Volume{11a24afc-f59d-40dc-88dc-b45b36849294}\
+PSComputerName        :
+PresetPathAcl         : System.Security.AccessControl.DirectorySecurity
+
+19
+
+Algorithm : SHA256
+Hash      : 4CAC14573E271CD786FDFC02287143FD3DE95CBBD84754D29BD3387ECD914669
+Path      : C:\Windows\SYSVOL\sysvol\corp.example.test\Policies\{31B2F340-016D-11D2-945F-00C04FB984F9}\GPT.INI
+
+**********************
+Windows PowerShell transcript end
+End time: 20261219201545
+**********************
+

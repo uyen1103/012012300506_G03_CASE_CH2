@@ -1,0 +1,883 @@
+Thoi gian: 12/18/2026 19:55:21
+May: G03-DC01
+
+
+InterfaceAlias       : Ethernet0
+InterfaceIndex       : 5
+InterfaceDescription : Intel(R) 82574L Gigabit Network Connection
+NetProfile.Name      : Unidentified network
+IPv4Address          : 192.168.10.10
+IPv6DefaultGateway   : 
+IPv4DefaultGateway   : 
+DNSServer            : ::1
+                       192.168.10.10
+                       192.168.10.11
+
+
+
+
+
+InterfaceAlias               Interface Address ServerAddresses                                                                                                                 
+                             Index     Family                                                                                                                                  
+--------------               --------- ------- ---------------                                                                                                                 
+Ethernet0                            5 IPv4    {192.168.10.10, 192.168.10.11}                                                                                                  
+Loopback Pseudo-Interface 1          1 IPv4    {}                                                                                                                              
+
+
+
+Leap Indicator: 0(no warning)
+Stratum: 1 (primary reference - syncd by radio clock)
+Precision: -23 (119.209ns per tick)
+Root Delay: 0.0000000s
+Root Dispersion: 10.0000000s
+ReferenceId: 0x4C4F434C (source name:  "LOCL")
+Last Successful Sync Time: 12/18/2026 7:54:04 PM
+Source: Local CMOS Clock
+Poll Interval: 6 (64s)
+
+
+
+AllowedDNSSuffixes                 : {}
+ChildDomains                       : {}
+ComputersContainer                 : CN=Computers,DC=corp,DC=example,DC=test
+DeletedObjectsContainer            : CN=Deleted Objects,DC=corp,DC=example,DC=test
+DistinguishedName                  : DC=corp,DC=example,DC=test
+DNSRoot                            : corp.example.test
+DomainControllersContainer         : OU=Domain Controllers,DC=corp,DC=example,DC=test
+DomainMode                         : Windows2016Domain
+DomainSID                          : S-1-5-21-3939547623-3543413180-3001411537
+ForeignSecurityPrincipalsContainer : CN=ForeignSecurityPrincipals,DC=corp,DC=example,DC=test
+Forest                             : corp.example.test
+InfrastructureMaster               : G03-DC01.corp.example.test
+LastLogonReplicationInterval       : 
+LinkedGroupPolicyObjects           : {CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=corp,DC=example,DC=test}
+LostAndFoundContainer              : CN=LostAndFound,DC=corp,DC=example,DC=test
+ManagedBy                          : 
+Name                               : corp
+NetBIOSName                        : EXAMPLE
+ObjectClass                        : domainDNS
+ObjectGUID                         : dbae18e6-ca4b-405f-8cb9-03d6d8bf12d2
+ParentDomain                       : 
+PDCEmulator                        : G03-DC01.corp.example.test
+PublicKeyRequiredPasswordRolling   : True
+QuotasContainer                    : CN=NTDS Quotas,DC=corp,DC=example,DC=test
+ReadOnlyReplicaDirectoryServers    : {}
+ReplicaDirectoryServers            : {G03-DC01.corp.example.test, G03-DC02.corp.example.test}
+RIDMaster                          : G03-DC01.corp.example.test
+SubordinateReferences              : {DC=ForestDnsZones,DC=corp,DC=example,DC=test, DC=DomainDnsZones,DC=corp,DC=example,DC=test, CN=Configuration,DC=corp,DC=example,DC=test}
+SystemsContainer                   : CN=System,DC=corp,DC=example,DC=test
+UsersContainer                     : CN=Users,DC=corp,DC=example,DC=test
+
+
+
+
+
+
+ApplicationPartitions : {DC=ForestDnsZones,DC=corp,DC=example,DC=test, DC=DomainDnsZones,DC=corp,DC=example,DC=test}
+CrossForestReferences : {}
+DomainNamingMaster    : G03-DC01.corp.example.test
+Domains               : {corp.example.test}
+ForestMode            : Windows2016Forest
+GlobalCatalogs        : {G03-DC01.corp.example.test, G03-DC02.corp.example.test}
+Name                  : corp.example.test
+PartitionsContainer   : CN=Partitions,CN=Configuration,DC=corp,DC=example,DC=test
+RootDomain            : corp.example.test
+SchemaMaster          : G03-DC01.corp.example.test
+Sites                 : {Default-First-Site-Name}
+SPNSuffixes           : {}
+UPNSuffixes           : {}
+
+
+
+
+
+
+ComputerObjectDN           : CN=G03-DC01,OU=Domain Controllers,DC=corp,DC=example,DC=test
+DefaultPartition           : DC=corp,DC=example,DC=test
+Domain                     : corp.example.test
+Enabled                    : True
+Forest                     : corp.example.test
+HostName                   : G03-DC01.corp.example.test
+InvocationId               : da9f1281-b18d-4ac4-bcec-9f76b1654080
+IPv4Address                : 192.168.10.10
+IPv6Address                : 
+IsGlobalCatalog            : True
+IsReadOnly                 : False
+LdapPort                   : 389
+Name                       : G03-DC01
+NTDSSettingsObjectDN       : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+OperatingSystem            : Windows Server 2022 Standard Evaluation
+OperatingSystemHotfix      : 
+OperatingSystemServicePack : 
+OperatingSystemVersion     : 10.0 (20348)
+OperationMasterRoles       : {SchemaMaster, DomainNamingMaster, PDCEmulator, RIDMaster...}
+Partitions                 : {DC=ForestDnsZones,DC=corp,DC=example,DC=test, DC=DomainDnsZones,DC=corp,DC=example,DC=test, 
+                             CN=Schema,CN=Configuration,DC=corp,DC=example,DC=test, CN=Configuration,DC=corp,DC=example,DC=test...}
+ServerObjectDN             : CN=G03-DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+ServerObjectGuid           : 3dffc04f-4f7d-469c-887f-f54582d1598a
+Site                       : Default-First-Site-Name
+SslPort                    : 636
+
+ComputerObjectDN           : CN=G03-DC02,OU=Domain Controllers,DC=corp,DC=example,DC=test
+DefaultPartition           : DC=corp,DC=example,DC=test
+Domain                     : corp.example.test
+Enabled                    : True
+Forest                     : corp.example.test
+HostName                   : G03-DC02.corp.example.test
+InvocationId               : a462e7e8-affd-4102-a61c-9999063a2816
+IPv4Address                : 192.168.10.11
+IPv6Address                : 
+IsGlobalCatalog            : True
+IsReadOnly                 : False
+LdapPort                   : 389
+Name                       : G03-DC02
+NTDSSettingsObjectDN       : CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+OperatingSystem            : Windows Server 2022 Standard Evaluation
+OperatingSystemHotfix      : 
+OperatingSystemServicePack : 
+OperatingSystemVersion     : 10.0 (20348)
+OperationMasterRoles       : {}
+Partitions                 : {DC=ForestDnsZones,DC=corp,DC=example,DC=test, DC=DomainDnsZones,DC=corp,DC=example,DC=test, 
+                             CN=Schema,CN=Configuration,DC=corp,DC=example,DC=test, CN=Configuration,DC=corp,DC=example,DC=test...}
+ServerObjectDN             : CN=G03-DC02,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+ServerObjectGuid           : f635ec5d-f1aa-4aa7-86e3-fa38a0ad6317
+Site                       : Default-First-Site-Name
+SslPort                    : 636
+
+
+
+
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC01.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+
+
+Directory Server Diagnosis
+
+
+Performing initial setup:
+
+   Trying to find home server...
+
+   Home Server = G03-DC01
+
+   * Identified AD Forest. 
+   Done gathering initial info.
+
+
+Doing initial required tests
+
+   
+   Testing server: Default-First-Site-Name\G03-DC01
+
+      Starting test: Connectivity
+
+         ......................... G03-DC01 passed test Connectivity
+
+   
+   Testing server: Default-First-Site-Name\G03-DC02
+
+      Starting test: Connectivity
+
+         ......................... G03-DC02 passed test Connectivity
+
+
+
+Doing primary tests
+
+   
+   Testing server: Default-First-Site-Name\G03-DC01
+
+      Starting test: Advertising
+
+         ......................... G03-DC01 passed test Advertising
+
+      Starting test: CheckSecurityError
+
+         [G03-DC01] No security related replication errors were found on this
+
+         DC!  To target the connection to a specific source DC use
+
+         /ReplSource:<DC>.
+
+         ......................... G03-DC01 passed test CheckSecurityError
+
+      Starting test: CutoffServers
+
+         ......................... G03-DC01 passed test CutoffServers
+
+      Starting test: FrsEvent
+
+         ......................... G03-DC01 passed test FrsEvent
+
+      Starting test: DFSREvent
+
+         There are warning or error events within the last 24 hours after the
+
+         SYSVOL has been shared.  Failing SYSVOL replication problems may cause
+
+         Group Policy problems. 
+         ......................... G03-DC01 failed test DFSREvent
+
+      Starting test: SysVolCheck
+
+         ......................... G03-DC01 passed test SysVolCheck
+
+      Starting test: FrsSysVol
+
+         ......................... G03-DC01 passed test FrsSysVol
+
+      Starting test: KccEvent
+
+         A warning event occurred.  EventID: 0x80000BEB
+
+            Time Generated: 12/18/2026   19:47:57
+
+            Event String:
+
+            The directory has been configured to not enforce per-attribute authorization during LDAP add operations. Warning events will be logged, but no requests will be blocked. 
+
+
+         A warning event occurred.  EventID: 0x80000BEE
+
+            Time Generated: 12/18/2026   19:47:57
+
+            Event String:
+
+            The directory has been configured to allow implicit owner privileges when initially setting or modifying the nTSecurityDescriptor attribute during LDAP add and modify operations. Warning events will be logged, but no requests will be blocked. 
+
+
+         A warning event occurred.  EventID: 0x80000B46
+
+            Time Generated: 12/18/2026   19:48:07
+
+            Event String:
+
+            The security of this directory server can be significantly enhanced by configuring the server to reject SASL (Negotiate, Kerberos, NTLM, or Digest) LDAP binds that do not request signing (integrity verification) and LDAP simple binds that are performed on a clear text (non-SSL/TLS-encrypted) connection.  Even if no clients are using such binds, configuring the server to reject them will improve the security of this server. 
+
+
+         A warning event occurred.  EventID: 0x80000BE1
+
+            Time Generated: 12/18/2026   19:48:07
+
+            Event String:
+
+            The security of this directory server can be significantly enhanced by configuring the server to enforce  validation of Channel Binding Tokens received in LDAP bind requests sent over LDAPS connections. Even if  no clients are issuing LDAP bind requests over LDAPS, configuring the server to validate Channel Binding  Tokens will improve the security of this server. 
+
+
+         ......................... G03-DC01 passed test KccEvent
+
+      Starting test: KnowsOfRoleHolders
+
+         ......................... G03-DC01 passed test KnowsOfRoleHolders
+
+      Starting test: MachineAccount
+
+         ......................... G03-DC01 passed test MachineAccount
+
+      Starting test: NCSecDesc
+
+         ......................... G03-DC01 passed test NCSecDesc
+
+      Starting test: NetLogons
+
+         ......................... G03-DC01 passed test NetLogons
+
+      Starting test: ObjectsReplicated
+
+         ......................... G03-DC01 passed test ObjectsReplicated
+
+      Starting test: OutboundSecureChannels
+
+         ** Did not run Outbound Secure Channels test because /testdomain: was
+
+         not entered
+
+         ......................... G03-DC01 passed test OutboundSecureChannels
+
+      Starting test: Replications
+
+         ......................... G03-DC01 passed test Replications
+
+      Starting test: RidManager
+
+         ......................... G03-DC01 passed test RidManager
+
+      Starting test: Services
+
+         ......................... G03-DC01 passed test Services
+
+      Starting test: SystemLog
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/18/2026   19:08:59
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com,0x8'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: No such host is known. (0x80072AF9)
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/18/2026   19:09:01
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com,0x8'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: No such host is known. (0x80072AF9)
+
+         A warning event occurred.  EventID: 0x00002720
+
+            Time Generated: 12/18/2026   19:09:08
+
+            Event String:
+
+            The application-specific permission settings do not grant Local Launch permission for the COM Server application with CLSID 
+
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/18/2026   19:09:50
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com,0x8'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: No such host is known. (0x80072AF9)
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:11:42
+
+            Event String:
+
+            Name resolution for the name time.windows.com timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/18/2026   19:11:42
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com,0x8'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: No such host is known. (0x80072AF9)
+
+         A warning event occurred.  EventID: 0x00000081
+
+            Time Generated: 12/18/2026   19:20:03
+
+            Event String:
+
+            NtpClient was unable to set a domain peer to use as a time source because of discovery error. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: The entry is not found. (0x800706E1)
+
+         A warning event occurred.  EventID: 0x000727A5
+
+            Time Generated: 12/18/2026   19:20:22
+
+            Event String:
+
+            The WinRM service is not listening for WS-Management requests. 
+
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:20:46
+
+            Event String:
+
+            Name resolution for the name _ldap._tcp.dc._msdcs.corp.example.test. timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:20:47
+
+            Event String:
+
+            Name resolution for the name _ldap._tcp.dc._msdcs.corp.example.test. timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x000727AA
+
+            Time Generated: 12/18/2026   19:21:07
+
+            Event String:
+
+            The WinRM service failed to create the following SPNs: WSMAN/WIN-LNNCS6AOJV0.corp.example.test; WSMAN/WIN-LNNCS6AOJV0. 
+
+
+         A warning event occurred.  EventID: 0x0000000C
+
+            Time Generated: 12/18/2026   19:21:24
+
+            Event String:
+
+            Time Provider NtpClient: This machine is configured to use the domain hierarchy to determine its time source, but it is the AD PDC emulator for the domain at the root of the forest, so there is no machine above it in the domain hierarchy to use as a time source. It is recommended that you either configure a reliable time service in the root domain, or manually configure the AD PDC to synchronize with an external time source. Otherwise, this machine will function as the authoritative time source in the domain hierarchy. If an external time source is not configured or used for this computer, you may choose to disable the NtpClient.
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:23:47
+
+            Event String:
+
+            Name resolution for the name v10.events.data.microsoft.com timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x00002720
+
+            Time Generated: 12/18/2026   19:26:29
+
+            Event String:
+
+            The application-specific permission settings do not grant Local Launch permission for the COM Server application with CLSID 
+
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:26:33
+
+            Event String:
+
+            Name resolution for the name slscr.update.microsoft.com timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x000727A5
+
+            Time Generated: 12/18/2026   19:28:05
+
+            Event String:
+
+            The WinRM service is not listening for WS-Management requests. 
+
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:28:43
+
+            Event String:
+
+            Name resolution for the name _ldap._tcp.dc._msdcs.corp.example.test. timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x000727AA
+
+            Time Generated: 12/18/2026   19:29:05
+
+            Event String:
+
+            The WinRM service failed to create the following SPNs: WSMAN/WIN-LNNCS6AOJV0.corp.example.test; WSMAN/WIN-LNNCS6AOJV0. 
+
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:29:05
+
+            Event String:
+
+            Name resolution for the name _ldap._tcp.gc._msdcs.corp.example.test. timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x0000000C
+
+            Time Generated: 12/18/2026   19:29:22
+
+            Event String:
+
+            Time Provider NtpClient: This machine is configured to use the domain hierarchy to determine its time source, but it is the AD PDC emulator for the domain at the root of the forest, so there is no machine above it in the domain hierarchy to use as a time source. It is recommended that you either configure a reliable time service in the root domain, or manually configure the AD PDC to synchronize with an external time source. Otherwise, this machine will function as the authoritative time source in the domain hierarchy. If an external time source is not configured or used for this computer, you may choose to disable the NtpClient.
+
+         A warning event occurred.  EventID: 0x00002720
+
+            Time Generated: 12/18/2026   19:29:59
+
+            Event String:
+
+            The application-specific permission settings do not grant Local Launch permission for the COM Server application with CLSID 
+
+
+         A warning event occurred.  EventID: 0x00001796
+
+            Time Generated: 12/18/2026   19:39:34
+
+            Event String:
+
+            Microsoft Windows Server has detected that NTLM authentication is presently being used between clients and this server. This event occurs once per boot of the server on the first time a client uses NTLM with this server.
+
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:47:59
+
+            Event String:
+
+            Name resolution for the name _ldap._tcp.dc._msdcs.corp.example.test. timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:48:00
+
+            Event String:
+
+            Name resolution for the name _ldap._tcp.dc._msdcs.corp.example.test. timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x000727AA
+
+            Time Generated: 12/18/2026   19:48:22
+
+            Event String:
+
+            The WinRM service failed to create the following SPNs: WSMAN/G03-DC01.corp.example.test; WSMAN/G03-DC01. 
+
+
+         A warning event occurred.  EventID: 0x0000A00A
+
+            Time Generated: 12/18/2026   19:48:38
+
+            Event String:
+
+            The Security System has detected a downgrade attempt when contacting the 3-part SPN 
+
+
+         A warning event occurred.  EventID: 0x0000A00A
+
+            Time Generated: 12/18/2026   19:48:38
+
+            Event String:
+
+            The Security System has detected a downgrade attempt when contacting the 3-part SPN 
+
+
+         A warning event occurred.  EventID: 0x0000000C
+
+            Time Generated: 12/18/2026   19:48:40
+
+            Event String:
+
+            Time Provider NtpClient: This machine is configured to use the domain hierarchy to determine its time source, but it is the AD PDC emulator for the domain at the root of the forest, so there is no machine above it in the domain hierarchy to use as a time source. It is recommended that you either configure a reliable time service in the root domain, or manually configure the AD PDC to synchronize with an external time source. Otherwise, this machine will function as the authoritative time source in the domain hierarchy. If an external time source is not configured or used for this computer, you may choose to disable the NtpClient.
+
+         A warning event occurred.  EventID: 0x00001796
+
+            Time Generated: 12/18/2026   19:48:53
+
+            Event String:
+
+            Microsoft Windows Server has detected that NTLM authentication is presently being used between clients and this server. This event occurs once per boot of the server on the first time a client uses NTLM with this server.
+
+
+         A warning event occurred.  EventID: 0x00002720
+
+            Time Generated: 12/18/2026   19:49:29
+
+            Event String:
+
+            The application-specific permission settings do not grant Local Launch permission for the COM Server application with CLSID 
+
+
+         A warning event occurred.  EventID: 0x00001795
+
+            Time Generated: 12/18/2026   19:51:25
+
+            Event String:
+
+            The program lsass.exe, with the assigned process ID 684, could not authenticate locally by using the target name ldap/win-lnncs6aojv0.corp.example.test. The target name used is not valid. A target name should refer to one of the local computer names, for example, the DNS host name.
+
+
+         An error event occurred.  EventID: 0x0000272C
+
+            Time Generated: 12/18/2026   19:51:26
+
+            Event String:
+
+            DCOM was unable to communicate with the computer G03-DC02.@missing_dnsHostName@ using any of the configured protocols; requested by PID     1514 (C:\Windows\system32\dcdiag.exe), while activating CLSID {8BC3F05E-D86B-11D0-A075-00C04FB68820}.
+
+         An error event occurred.  EventID: 0x0000272C
+
+            Time Generated: 12/18/2026   19:52:12
+
+            Event String:
+
+            DCOM was unable to communicate with the computer G03-DC02.@missing_dnsHostName@ using any of the configured protocols; requested by PID      228 (C:\Windows\system32\dcdiag.exe), while activating CLSID {8BC3F05E-D86B-11D0-A075-00C04FB68820}.
+
+         A warning event occurred.  EventID: 0x000003F6
+
+            Time Generated: 12/18/2026   19:53:54
+
+            Event String:
+
+            Name resolution for the name wdcp.microsoft.com timed out after none of the configured DNS servers responded.
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/18/2026   19:54:04
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: This is usually a temporary error during hostname resolution and means that the local server did not receive a response from an authoritative server. (0x80072AFA)
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/18/2026   19:54:15
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: This is usually a temporary error during hostname resolution and means that the local server did not receive a response from an authoritative server. (0x80072AFA)
+
+         A warning event occurred.  EventID: 0x00000086
+
+            Time Generated: 12/18/2026   19:54:16
+
+            Event String:
+
+            NtpClient was unable to set a manual peer to use as a time source because of DNS resolution error on 'time.windows.com'. NtpClient will try again in 15 minutes and double the reattempt interval thereafter. The error was: This is usually a temporary error during hostname resolution and means that the local server did not receive a response from an authoritative server. (0x80072AFA)
+
+         ......................... G03-DC01 failed test SystemLog
+
+      Starting test: Topology
+
+         ......................... G03-DC01 passed test Topology
+
+      Starting test: VerifyEnterpriseReferences
+
+         ......................... G03-DC01 passed test
+
+         VerifyEnterpriseReferences
+
+      Starting test: VerifyReferences
+
+         ......................... G03-DC01 passed test VerifyReferences
+
+      Starting test: VerifyReplicas
+
+         ......................... G03-DC01 passed test VerifyReplicas
+
+   
+   Testing server: Default-First-Site-Name\G03-DC02
+
+      Starting test: Advertising
+
+         ......................... G03-DC02 passed test Advertising
+
+      Starting test: CheckSecurityError
+
+         [G03-DC02] No security related replication errors were found on this
+
+         DC!  To target the connection to a specific source DC use
+
+         /ReplSource:<DC>.
+
+         ......................... G03-DC02 passed test CheckSecurityError
+
+      Starting test: CutoffServers
+
+         ......................... G03-DC02 passed test CutoffServers
+
+      Starting test: FrsEvent
+
+         ......................... G03-DC02 passed test FrsEvent
+
+      Starting test: DFSREvent
+
+         The event log DFS Replication on server G03-DC02.corp.example.test
+
+         could not be queried, error 0x6ba "The RPC server is unavailable."
+
+         ......................... G03-DC02 failed test DFSREvent
+
+      Starting test: SysVolCheck
+
+         ......................... G03-DC02 passed test SysVolCheck
+
+      Starting test: FrsSysVol
+
+         ......................... G03-DC02 passed test FrsSysVol
+
+      Starting test: KccEvent
+
+         The event log Directory Service on server G03-DC02.corp.example.test
+
+         could not be queried, error 0x6ba "The RPC server is unavailable."
+
+         ......................... G03-DC02 failed test KccEvent
+
+      Starting test: KnowsOfRoleHolders
+
+         ......................... G03-DC02 passed test KnowsOfRoleHolders
+
+      Starting test: MachineAccount
+
+         ......................... G03-DC02 passed test MachineAccount
+
+      Starting test: NCSecDesc
+
+         ......................... G03-DC02 passed test NCSecDesc
+
+      Starting test: NetLogons
+
+         ......................... G03-DC02 passed test NetLogons
+
+      Starting test: ObjectsReplicated
+
+         ......................... G03-DC02 passed test ObjectsReplicated
+
+      Starting test: OutboundSecureChannels
+
+         ** Did not run Outbound Secure Channels test because /testdomain: was
+
+         not entered
+
+         ......................... G03-DC02 passed test OutboundSecureChannels
+
+      Starting test: Replications
+
+         ......................... G03-DC02 passed test Replications
+
+      Starting test: RidManager
+
+         ......................... G03-DC02 passed test RidManager
+
+      Starting test: Services
+
+         ......................... G03-DC02 passed test Services
+
+      Starting test: SystemLog
+
+         The event log System on server G03-DC02.corp.example.test could not be
+
+         queried, error 0x6ba "The RPC server is unavailable."
+
+         ......................... G03-DC02 failed test SystemLog
+
+      Starting test: Topology
+
+         ......................... G03-DC02 passed test Topology
+
+      Starting test: VerifyEnterpriseReferences
+
+         ......................... G03-DC02 passed test
+
+         VerifyEnterpriseReferences
+
+      Starting test: VerifyReferences
+
+         ......................... G03-DC02 passed test VerifyReferences
+
+      Starting test: VerifyReplicas
+
+         ......................... G03-DC02 passed test VerifyReplicas
+
+   
+      Starting test: DNS
+
+         
+
+            DNS Tests are running and not hung. Please wait a few minutes...
+
+            
+               Starting test: DNS
+
+                  ......................... G03-DC02 passed test DNS
+
+         ......................... G03-DC01 passed test DNS
+
+   
+   Running partition tests on : ForestDnsZones
+
+      Starting test: CheckSDRefDom
+
+         ......................... ForestDnsZones passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... ForestDnsZones passed test
+
+         CrossRefValidation
+
+   
+   Running partition tests on : DomainDnsZones
+
+      Starting test: CheckSDRefDom
+
+         ......................... DomainDnsZones passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... DomainDnsZones passed test
+
+         CrossRefValidation
+
+   
+   Running partition tests on : Schema
+
+      Starting test: CheckSDRefDom
+
+         ......................... Schema passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... Schema passed test CrossRefValidation
+
+   
+   Running partition tests on : Configuration
+
+      Starting test: CheckSDRefDom
+
+         ......................... Configuration passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... Configuration passed test CrossRefValidation
+
+   
+   Running partition tests on : corp
+
+      Starting test: CheckSDRefDom
+
+         ......................... corp passed test CheckSDRefDom
+
+      Starting test: CrossRefValidation
+
+         ......................... corp passed test CrossRefValidation
+
+   
+   Running enterprise tests on : corp.example.test
+
+      Starting test: DNS
+
+         ......................... corp.example.test passed test DNS
+
+      Starting test: LocatorCheck
+
+         ......................... corp.example.test passed test LocatorCheck
+
+      Starting test: FsmoCheck
+
+         ......................... corp.example.test passed test FsmoCheck
+
+      Starting test: Intersite
+
+         ......................... corp.example.test passed test Intersite
+
+Replication Summary Start Time: 2026-12-18 19:57:30
+
+
+
+Beginning data collection for replication summary, this may take awhile:
+
+  .....
+
+
+
+
+
+Source DSA          largest delta    fails/total %%   error
+
+ G03-DC01                     :41s    0 /   5    0  
+
+ G03-DC02                     :41s    0 /   5    0  
+
+
+
+
+
+Destination DSA     largest delta    fails/total %%   error
+
+ G03-DC01                     :41s    0 /   5    0  
+
+ G03-DC02                     :41s    0 /   5    0  
+
+
+
+
+

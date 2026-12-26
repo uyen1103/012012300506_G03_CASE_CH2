@@ -1,0 +1,78 @@
+===== C:\Case\Transcript\E18_FSMO_PDC.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261219201023
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC01 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2212
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E18_FSMO_PDC.txt
+
+Saturday, December 19, 2026 8:10:23 PM
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC01.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+Move Operation Master Role
+Do you want to move role 'PDCEmulator' to server 'G03-DC02.corp.example.test' ?
+&Yes  Yes to &All  &No  No to A&ll  &Suspend
+Y
+
+
+PS C:\Case> netdom query fsmo
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC02.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+PS C:\Case> Move-ADDirectoryServerOperationMasterRole -Identity "G03-DC01" -OperationMasterRole PDCEmulator
+Move Operation Master Role
+Do you want to move role 'PDCEmulator' to server 'G03-DC01.corp.example.test' ?
+&Yes  Yes to &All  &No  No to A&ll  &Suspend
+Y
+PS C:\Case> netdom query fsmo
+repadmin /replsummary
+Get-Date
+Stop-Transcript
+Test-Path "C:\Case\Transcript\E18_FSMO_PDC.txt"
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC01.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+Replication Summary Start Time: 2026-12-19 20:11:38
+
+Beginning data collection for replication summary, this may take awhile:
+  .....
+
+
+Source DSA          largest delta    fails/total %%   error
+ G03-DC01                  04m:56s    0 /   5    0
+ G03-DC02                  04m:56s    0 /   5    0
+
+
+Destination DSA     largest delta    fails/total %%   error
+ G03-DC01                  04m:56s    0 /   5    0
+ G03-DC02                  04m:56s    0 /   5    0
+
+Saturday, December 19, 2026 8:11:38 PM
+**********************
+Windows PowerShell transcript end
+End time: 20261219201138
+**********************
+

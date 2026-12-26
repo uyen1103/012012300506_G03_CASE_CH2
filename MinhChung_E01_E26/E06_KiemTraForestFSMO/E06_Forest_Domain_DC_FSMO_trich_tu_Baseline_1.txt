@@ -1,0 +1,120 @@
+Trích từ Baseline_1.txt, G03-DC01, 18/12/2026 19:55:21 (Get-ADDomain, Get-ADForest, Get-ADDomainController, netdom query fsmo)
+
+AllowedDNSSuffixes                 : {}
+ChildDomains                       : {}
+ComputersContainer                 : CN=Computers,DC=corp,DC=example,DC=test
+DeletedObjectsContainer            : CN=Deleted Objects,DC=corp,DC=example,DC=test
+DistinguishedName                  : DC=corp,DC=example,DC=test
+DNSRoot                            : corp.example.test
+DomainControllersContainer         : OU=Domain Controllers,DC=corp,DC=example,DC=test
+DomainMode                         : Windows2016Domain
+DomainSID                          : S-1-5-21-3939547623-3543413180-3001411537
+ForeignSecurityPrincipalsContainer : CN=ForeignSecurityPrincipals,DC=corp,DC=example,DC=test
+Forest                             : corp.example.test
+InfrastructureMaster               : G03-DC01.corp.example.test
+LastLogonReplicationInterval       : 
+LinkedGroupPolicyObjects           : {CN={31B2F340-016D-11D2-945F-00C04FB984F9},CN=Policies,CN=System,DC=corp,DC=example,DC=test}
+LostAndFoundContainer              : CN=LostAndFound,DC=corp,DC=example,DC=test
+ManagedBy                          : 
+Name                               : corp
+NetBIOSName                        : EXAMPLE
+ObjectClass                        : domainDNS
+ObjectGUID                         : dbae18e6-ca4b-405f-8cb9-03d6d8bf12d2
+ParentDomain                       : 
+PDCEmulator                        : G03-DC01.corp.example.test
+PublicKeyRequiredPasswordRolling   : True
+QuotasContainer                    : CN=NTDS Quotas,DC=corp,DC=example,DC=test
+ReadOnlyReplicaDirectoryServers    : {}
+ReplicaDirectoryServers            : {G03-DC01.corp.example.test, G03-DC02.corp.example.test}
+RIDMaster                          : G03-DC01.corp.example.test
+SubordinateReferences              : {DC=ForestDnsZones,DC=corp,DC=example,DC=test, DC=DomainDnsZones,DC=corp,DC=example,DC=test, CN=Configuration,DC=corp,DC=example,DC=test}
+SystemsContainer                   : CN=System,DC=corp,DC=example,DC=test
+UsersContainer                     : CN=Users,DC=corp,DC=example,DC=test
+
+
+
+
+
+
+ApplicationPartitions : {DC=ForestDnsZones,DC=corp,DC=example,DC=test, DC=DomainDnsZones,DC=corp,DC=example,DC=test}
+CrossForestReferences : {}
+DomainNamingMaster    : G03-DC01.corp.example.test
+Domains               : {corp.example.test}
+ForestMode            : Windows2016Forest
+GlobalCatalogs        : {G03-DC01.corp.example.test, G03-DC02.corp.example.test}
+Name                  : corp.example.test
+PartitionsContainer   : CN=Partitions,CN=Configuration,DC=corp,DC=example,DC=test
+RootDomain            : corp.example.test
+SchemaMaster          : G03-DC01.corp.example.test
+Sites                 : {Default-First-Site-Name}
+SPNSuffixes           : {}
+UPNSuffixes           : {}
+
+
+
+
+
+
+ComputerObjectDN           : CN=G03-DC01,OU=Domain Controllers,DC=corp,DC=example,DC=test
+DefaultPartition           : DC=corp,DC=example,DC=test
+Domain                     : corp.example.test
+Enabled                    : True
+Forest                     : corp.example.test
+HostName                   : G03-DC01.corp.example.test
+InvocationId               : da9f1281-b18d-4ac4-bcec-9f76b1654080
+IPv4Address                : 192.168.10.10
+IPv6Address                : 
+IsGlobalCatalog            : True
+IsReadOnly                 : False
+LdapPort                   : 389
+Name                       : G03-DC01
+NTDSSettingsObjectDN       : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+OperatingSystem            : Windows Server 2022 Standard Evaluation
+OperatingSystemHotfix      : 
+OperatingSystemServicePack : 
+OperatingSystemVersion     : 10.0 (20348)
+OperationMasterRoles       : {SchemaMaster, DomainNamingMaster, PDCEmulator, RIDMaster...}
+Partitions                 : {DC=ForestDnsZones,DC=corp,DC=example,DC=test, DC=DomainDnsZones,DC=corp,DC=example,DC=test, 
+                             CN=Schema,CN=Configuration,DC=corp,DC=example,DC=test, CN=Configuration,DC=corp,DC=example,DC=test...}
+ServerObjectDN             : CN=G03-DC01,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+ServerObjectGuid           : 3dffc04f-4f7d-469c-887f-f54582d1598a
+Site                       : Default-First-Site-Name
+SslPort                    : 636
+
+ComputerObjectDN           : CN=G03-DC02,OU=Domain Controllers,DC=corp,DC=example,DC=test
+DefaultPartition           : DC=corp,DC=example,DC=test
+Domain                     : corp.example.test
+Enabled                    : True
+Forest                     : corp.example.test
+HostName                   : G03-DC02.corp.example.test
+InvocationId               : a462e7e8-affd-4102-a61c-9999063a2816
+IPv4Address                : 192.168.10.11
+IPv6Address                : 
+IsGlobalCatalog            : True
+IsReadOnly                 : False
+LdapPort                   : 389
+Name                       : G03-DC02
+NTDSSettingsObjectDN       : CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+OperatingSystem            : Windows Server 2022 Standard Evaluation
+OperatingSystemHotfix      : 
+OperatingSystemServicePack : 
+OperatingSystemVersion     : 10.0 (20348)
+OperationMasterRoles       : {}
+Partitions                 : {DC=ForestDnsZones,DC=corp,DC=example,DC=test, DC=DomainDnsZones,DC=corp,DC=example,DC=test, 
+                             CN=Schema,CN=Configuration,DC=corp,DC=example,DC=test, CN=Configuration,DC=corp,DC=example,DC=test...}
+ServerObjectDN             : CN=G03-DC02,CN=Servers,CN=Default-First-Site-Name,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+ServerObjectGuid           : f635ec5d-f1aa-4aa7-86e3-fa38a0ad6317
+Site                       : Default-First-Site-Name
+SslPort                    : 636
+
+
+
+
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC01.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+
+

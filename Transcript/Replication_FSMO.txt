@@ -1,0 +1,560 @@
+# Replication_FSMO - nhóm 3 (G03), ghép từ transcript thật của hai DC (không chỉnh sửa nội dung).
+# Thời điểm: transcript E14-E18 ở DC01 và E14/E16 ở DC02 chạy ngày 19/12 (buổi tối) và 20/12/2026, SAU khi revert Recycle Bin. Không lẫn với bản chạy trước revert.
+# E16_dcdiag_DC02 chạy 19/12 20:02, trước khi DC02 tắt đột ngột 20:47 (C29); có DFSREvent và Intersite failed tại thời điểm đó.
+
+######## G03-DC01 ########
+
+===== C:\Case\Transcript\E14_SYSVOL_DC01.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261219201516
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC01 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2212
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E14_SYSVOL_DC01.txt
+
+Saturday, December 19, 2026 8:15:16 PM
+G03-DC01
+
+AvailabilityType      : NonClustered
+CachingMode           : Manual
+CATimeout             : 0
+CompressData          : False
+ConcurrentUserLimit   : 0
+ContinuouslyAvailable : False
+CurrentUsers          : 0
+Description           : Logon server share
+EncryptData           : False
+FolderEnumerationMode : Unrestricted
+IdentityRemoting      : False
+Infrastructure        : False
+LeasingMode           : Shared
+Name                  : NETLOGON
+Path                  : C:\Windows\SYSVOL\sysvol\corp.example.test\SCRIPTS
+Scoped                : False
+ScopeName             : *
+SecurityDescriptor    : O:BAG:SYD:(A;;0x1200a9;;;WD)(A;;FA;;;BA)
+ShadowCopy            : False
+ShareState            : Online
+ShareType             : FileSystemDirectory
+SmbInstance           : Default
+Special               : False
+Temporary             : False
+Volume                : \\?\Volume{346f3074-060b-4c42-a2a6-4c4bab9f911a}\
+PSComputerName        :
+PresetPathAcl         : System.Security.AccessControl.DirectorySecurity
+
+
+AvailabilityType      : NonClustered
+CachingMode           : Manual
+CATimeout             : 0
+CompressData          : False
+ConcurrentUserLimit   : 0
+ContinuouslyAvailable : False
+CurrentUsers          : 0
+Description           : Logon server share
+EncryptData           : False
+FolderEnumerationMode : Unrestricted
+IdentityRemoting      : False
+Infrastructure        : False
+LeasingMode           : Shared
+Name                  : SYSVOL
+Path                  : C:\Windows\SYSVOL\sysvol
+Scoped                : False
+ScopeName             : *
+SecurityDescriptor    : O:BAG:SYD:(A;;0x1200a9;;;WD)(A;;FA;;;BA)(A;;FA;;;AU)
+ShadowCopy            : False
+ShareState            : Online
+ShareType             : FileSystemDirectory
+SmbInstance           : Default
+Special               : False
+Temporary             : False
+Volume                : \\?\Volume{346f3074-060b-4c42-a2a6-4c4bab9f911a}\
+PSComputerName        :
+PresetPathAcl         : System.Security.AccessControl.DirectorySecurity
+
+19
+
+Algorithm : SHA256
+Hash      : 4CAC14573E271CD786FDFC02287143FD3DE95CBBD84754D29BD3387ECD914669
+Path      : C:\Windows\SYSVOL\sysvol\corp.example.test\Policies\{31B2F340-016D-11D2-945F-00C04FB984F9}\GPT.INI
+
+**********************
+Windows PowerShell transcript end
+End time: 20261219201522
+**********************
+
+===== C:\Case\Transcript\E15_Marker_Tao.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261220190909
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC01 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2124
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E15_Marker_Tao.txt
+
+Sunday, December 20, 2026 7:09:09 PM
+
+Name       : Marker-G03
+ObjectGUID : c24c14f9-c909-4a34-9d0d-8250295f9b0f
+
+Syncing all NC's held on G03-DC01.
+Syncing partition: DC=ForestDnsZones,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: DC=DomainDnsZones,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: CN=Schema,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261220190910
+**********************
+
+===== C:\Case\Transcript\E15_Marker_Xoa.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261220191022
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC01 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2124
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E15_Marker_Xoa.txt
+
+Sunday, December 20, 2026 7:10:22 PM
+Syncing all NC's held on G03-DC01.
+Syncing partition: DC=ForestDnsZones,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: DC=DomainDnsZones,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: CN=Schema,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+
+Syncing partition: DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication is in progress:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: The following replication completed successfully:
+    From: CN=NTDS Settings,CN=G03-DC02,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+    To  : CN=NTDS Settings,CN=G03-DC01,CN=Servers,CN=HCM-Site,CN=Sites,CN=Configuration,DC=corp,DC=example,DC=test
+CALLBACK MESSAGE: SyncAll Finished.
+SyncAll terminated with no errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261220191022
+**********************
+
+===== C:\Case\Transcript\E18_FSMO_PDC.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261219201023
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC01 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2212
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E18_FSMO_PDC.txt
+
+Saturday, December 19, 2026 8:10:23 PM
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC01.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+Move Operation Master Role
+Do you want to move role 'PDCEmulator' to server 'G03-DC02.corp.example.test' ?
+&Yes  Yes to &All  &No  No to A&ll  &Suspend
+Y
+
+
+PS C:\Case> netdom query fsmo
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC02.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+PS C:\Case> Move-ADDirectoryServerOperationMasterRole -Identity "G03-DC01" -OperationMasterRole PDCEmulator
+Move Operation Master Role
+Do you want to move role 'PDCEmulator' to server 'G03-DC01.corp.example.test' ?
+&Yes  Yes to &All  &No  No to A&ll  &Suspend
+Y
+PS C:\Case> netdom query fsmo
+repadmin /replsummary
+Get-Date
+Stop-Transcript
+Test-Path "C:\Case\Transcript\E18_FSMO_PDC.txt"
+Schema master               G03-DC01.corp.example.test
+Domain naming master        G03-DC01.corp.example.test
+PDC                         G03-DC01.corp.example.test
+RID pool manager            G03-DC01.corp.example.test
+Infrastructure master       G03-DC01.corp.example.test
+The command completed successfully.
+Replication Summary Start Time: 2026-12-19 20:11:38
+
+Beginning data collection for replication summary, this may take awhile:
+  .....
+
+
+Source DSA          largest delta    fails/total %%   error
+ G03-DC01                  04m:56s    0 /   5    0
+ G03-DC02                  04m:56s    0 /   5    0
+
+
+Destination DSA     largest delta    fails/total %%   error
+ G03-DC01                  04m:56s    0 /   5    0
+ G03-DC02                  04m:56s    0 /   5    0
+
+Saturday, December 19, 2026 8:11:38 PM
+**********************
+Windows PowerShell transcript end
+End time: 20261219201138
+**********************
+
+===== C:\Baseline\E16_dcdiag_dns.txt =====
+
+Directory Server Diagnosis
+
+
+Performing initial setup:
+
+   Trying to find home server...
+
+   Home Server = G03-DC01
+
+   * Identified AD Forest. 
+   Done gathering initial info.
+
+
+Doing initial required tests
+
+   
+   Testing server: HCM-Site\G03-DC01
+
+      Starting test: Connectivity
+
+         ......................... G03-DC01 passed test Connectivity
+
+   
+   Testing server: HCM-Site\G03-DC02
+
+      Starting test: Connectivity
+
+         ......................... G03-DC02 passed test Connectivity
+
+
+
+Doing primary tests
+
+   
+   Testing server: HCM-Site\G03-DC01
+
+   
+   Testing server: HCM-Site\G03-DC02
+
+   
+      Starting test: DNS
+
+            
+               Starting test: DNS
+
+                  
+
+                  DNS Tests are running and not hung. Please wait a few
+
+                  minutes...
+
+                  ......................... G03-DC02 passed test DNS
+
+         ......................... G03-DC01 passed test DNS
+
+   
+   Running partition tests on : ForestDnsZones
+
+   
+   Running partition tests on : DomainDnsZones
+
+   
+   Running partition tests on : Schema
+
+   
+   Running partition tests on : Configuration
+
+   
+   Running partition tests on : corp
+
+   
+   Running enterprise tests on : corp.example.test
+
+      Starting test: DNS
+
+         ......................... corp.example.test passed test DNS
+
+
+######## G03-DC02 ########
+
+===== C:\Case\Transcript\E14_SYSVOL_DC02.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261219201542
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC02 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noExit -Command Invoke-SConfigLogon
+Process ID: 3404
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E14_SYSVOL_DC02.txt
+
+Saturday, December 19, 2026 8:15:42 PM
+G03-DC02
+
+AvailabilityType      : NonClustered
+CachingMode           : Manual
+CATimeout             : 0
+CompressData          : False
+ConcurrentUserLimit   : 0
+ContinuouslyAvailable : False
+CurrentUsers          : 0
+Description           : Logon server share
+EncryptData           : False
+FolderEnumerationMode : Unrestricted
+IdentityRemoting      : False
+Infrastructure        : False
+LeasingMode           : Shared
+Name                  : NETLOGON
+Path                  : C:\Windows\SYSVOL\sysvol\corp.example.test\SCRIPTS
+Scoped                : False
+ScopeName             : *
+SecurityDescriptor    : O:BAG:SYD:(A;;0x1200a9;;;WD)(A;;FA;;;BA)
+ShadowCopy            : False
+ShareState            : Online
+ShareType             : FileSystemDirectory
+SmbInstance           : Default
+Special               : False
+Temporary             : False
+Volume                : \\?\Volume{11a24afc-f59d-40dc-88dc-b45b36849294}\
+PSComputerName        :
+PresetPathAcl         : System.Security.AccessControl.DirectorySecurity
+
+
+AvailabilityType      : NonClustered
+CachingMode           : Manual
+CATimeout             : 0
+CompressData          : False
+ConcurrentUserLimit   : 0
+ContinuouslyAvailable : False
+CurrentUsers          : 0
+Description           : Logon server share
+EncryptData           : False
+FolderEnumerationMode : Unrestricted
+IdentityRemoting      : False
+Infrastructure        : False
+LeasingMode           : Shared
+Name                  : SYSVOL
+Path                  : C:\Windows\SYSVOL\sysvol
+Scoped                : False
+ScopeName             : *
+SecurityDescriptor    : O:BAG:SYD:(A;;0x1200a9;;;WD)(A;;FA;;;BA)(A;;FA;;;AU)
+ShadowCopy            : False
+ShareState            : Online
+ShareType             : FileSystemDirectory
+SmbInstance           : Default
+Special               : False
+Temporary             : False
+Volume                : \\?\Volume{11a24afc-f59d-40dc-88dc-b45b36849294}\
+PSComputerName        :
+PresetPathAcl         : System.Security.AccessControl.DirectorySecurity
+
+19
+
+Algorithm : SHA256
+Hash      : 4CAC14573E271CD786FDFC02287143FD3DE95CBBD84754D29BD3387ECD914669
+Path      : C:\Windows\SYSVOL\sysvol\corp.example.test\Policies\{31B2F340-016D-11D2-945F-00C04FB984F9}\GPT.INI
+
+**********************
+Windows PowerShell transcript end
+End time: 20261219201545
+**********************
+
+===== C:\Case\Transcript\E16_dcdiag_DC02.txt =====
+**********************
+Windows PowerShell transcript start
+Start time: 20261219195837
+Username: EXAMPLE\Administrator
+RunAs User: EXAMPLE\Administrator
+Configuration Name: 
+Machine: G03-DC02 (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noExit -Command Invoke-SConfigLogon
+Process ID: 3404
+PSVersion: 5.1.20348.558
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.558
+BuildVersion: 10.0.20348.558
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Case\Transcript\E16_dcdiag_DC02.txt
+         [G03-DC01] No security related replication errors were found on this DC!  To target the connection to a specific source DC use /ReplSource:<DC>.
+         The event log DFS Replication on server G03-DC01.corp.example.test could not be queried, error 0x6ba "The RPC server is unavailable."
+         ......................... G03-DC01 failed test DFSREvent
+         The event log Directory Service on server G03-DC01.corp.example.test could not be queried, error 0x6ba "The RPC server is unavailable."
+         ......................... G03-DC01 failed test KccEvent
+         ** Did not run Outbound Secure Channels test because /testdomain: was not entered
+         The event log System on server G03-DC01.corp.example.test could not be queried, error 0x6ba "The RPC server is unavailable."
+         ......................... G03-DC01 failed test SystemLog
+         [G03-DC02] No security related replication errors were found on this DC!  To target the connection to a specific source DC use /ReplSource:<DC>.
+         There are warning or error events within the last 24 hours after the SYSVOL has been shared.  Failing SYSVOL replication problems may cause Group Policy problems.
+         ......................... G03-DC02 failed test DFSREvent
+         ** Did not run Outbound Secure Channels test because /testdomain: was not entered
+         ......................... corp.example.test failed test Intersite
+Replication Summary Start Time: 2026-12-19 20:02:02
+
+Beginning data collection for replication summary, this may take awhile:
+  .....
+
+
+Source DSA          largest delta    fails/total %%   error
+ G03-DC01                     :33s    0 /   5    0
+ G03-DC02                     :33s    0 /   5    0
+
+
+Destination DSA     largest delta    fails/total %%   error
+ G03-DC01                     :34s    0 /   5    0
+ G03-DC02                     :34s    0 /   5    0
+
+**********************
+Windows PowerShell transcript end
+End time: 20261219200203
+**********************
