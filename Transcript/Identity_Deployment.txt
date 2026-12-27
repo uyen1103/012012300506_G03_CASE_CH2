@@ -65,7 +65,7 @@ Line 104: Allow EXAMPLE\GG_G03_Helpdesk_L1      SPECIAL ACCESS for lockoutTime
 
 Transcript stopped, output file is C:\Case\Transcript\Identity_kiemtra_21122026.txt
 
-===== E10_Import_G03_Log.csv (nhật ký nhập 12 người dùng, 18/12/2026) =====
+===== E10_04_Import_G03_Log.csv (nhật ký nhập 12 người dùng, 18/12/2026) =====
 "Time","SamAccountName","Department","Status","Message"
 "2026-12-18 20:15:42","an.nguyen","Operations","OK","Thêm vào nhóm GG_G03_Operations_Users"
 "2026-12-18 20:15:42","binh.tran","Operations","OK","Thêm vào nhóm GG_G03_Operations_Users"
