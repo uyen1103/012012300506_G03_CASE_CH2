@@ -1,4 +1,4 @@
-"Time","SamAccountName","Department","Status","Message"
+﻿"Time","SamAccountName","Department","Status","Message"
 "2026-12-18 20:15:42","an.nguyen","Operations","OK","Thêm vào nhóm GG_G03_Operations_Users"
 "2026-12-18 20:15:42","binh.tran","Operations","OK","Thêm vào nhóm GG_G03_Operations_Users"
 "2026-12-18 20:15:42","chi.le","Operations","OK","Thêm vào nhóm GG_G03_Operations_Users"
